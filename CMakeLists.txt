@@ -16,3 +16,6 @@ endif()
 
 # 编译技术原型程序：add_executable(生成的可执行文件名 源码路径)
 add_executable(00_env_check spikes/00_env_check.cpp)
+# add_executable(01_blocking_echo spikes/01_blocking_echo.cpp)
+add_executable(01_server01 spikes/01_server01.cpp)
+add_executable(01_client01 spikes/01_client01.cpp)
