@@ -4,6 +4,7 @@ cmake-build-*/
 
 # 编辑器个人配置与中间产物
 .vscode/
+.vs/
 *.o
 *.a
 *.so
